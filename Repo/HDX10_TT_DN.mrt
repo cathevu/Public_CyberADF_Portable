@@ -6,7 +6,11 @@
     <DataSources isList="true" count="4">
       <Table0 Ref="2" type="DataTableSource" isKey="true">
         <Alias>Table0</Alias>
+<<<<<<< HEAD
         <Columns isList="true" count="195">
+=======
+        <Columns isList="true" count="194">
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
           <value>Ma_Dvcs,System.String</value>
           <value>Stt_Rec,System.String</value>
           <value>Ma_Ct,System.String</value>
@@ -178,7 +182,10 @@
           <value>StrUQ,System.String</value>
           <value>So_HDMG,System.String</value>
           <value>Loai_HD,System.String</value>
+<<<<<<< HEAD
           <value>strThuLao,System.String</value>
+=======
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
           <value>Ngay_Cuoi_Thang1,System.DateTime</value>
           <value>Ngay_Het_Han_HD,System.String</value>
           <value>Ngay_Hien_Tai,System.String</value>
@@ -445,7 +452,11 @@
               <Name>Text7</Name>
               <Page isRef="6" />
               <Parent isRef="9" />
+<<<<<<< HEAD
               <Text>-  Căn cứ Luật Thương mại số 36/2005/QH11 ngày 14/06/2005 và các văn bản pháp luật liên quan;
+=======
+              <Text>-  Căn cứ Bộ luật Thương mại số 36/2005/QH11 ngày 14/6/2015 và các văn bản pháp luật liên quan;
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
 -  Căn cứ Luật dân sự số 91/2015/QH13 ngày 24/11/2015 và các văn bản pháp luật liên quan;	
 -  Căn cứ vào nhu cầu và khả năng của các bên.Chúng tôi gồm:</Text>
               <TextBrush>Black</TextBrush>
@@ -2367,7 +2378,11 @@
       <Components isList="true" count="3">
         <PageFooterBand2 Ref="229" type="PageFooterBand" isKey="true">
           <Brush>Transparent</Brush>
+<<<<<<< HEAD
           <ClientRectangle>0,393.52,181,8</ClientRectangle>
+=======
+          <ClientRectangle>0,278.8,181,8</ClientRectangle>
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
           <Components isList="true" count="1">
             <Text68 Ref="230" type="Text" isKey="true">
               <Border>Top;Black;1;Solid;False;4;Black</Border>
@@ -3939,10 +3954,17 @@
     <value>Stimulsoft.Report.Dll</value>
   </ReferencedAssemblies>
   <ReportAlias>Report</ReportAlias>
+<<<<<<< HEAD
   <ReportChanged>11/17/2026 1:36:21 PM</ReportChanged>
   <ReportCreated>1/11/2017 11:57:33 AM</ReportCreated>
   <ReportFile>D:\Cyber\ADF\Repo\HDX10_TT_DN.mrt</ReportFile>
   <ReportGuid>0e2ebed85fe2432b84dfd6408bac9bb4</ReportGuid>
+=======
+  <ReportChanged>8/26/2026 2:45:17 PM</ReportChanged>
+  <ReportCreated>1/11/2017 11:57:33 AM</ReportCreated>
+  <ReportFile>D:\CYBERSOFT\ADF_2025\Repo\HDX10_TT_DN.mrt</ReportFile>
+  <ReportGuid>72648c11a7ee447797112d9480d251c4</ReportGuid>
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
   <ReportImage isNull="true" />
   <ReportName>Report</ReportName>
   <ReportUnit>Millimeters</ReportUnit>

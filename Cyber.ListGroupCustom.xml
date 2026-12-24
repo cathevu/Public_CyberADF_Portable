@@ -22,10 +22,13 @@ Cyber.ListGroupCustom
   resource lookups using this strongly typed resource class.
 </summary>
 </member>
+<<<<<<< HEAD
 <member name="P:Cyber.ListGroupCustom.My.Resources.Resources.attachment_16x16">
 <summary>
   Looks up a localized resource of type System.Drawing.Bitmap.
 </summary>
 </member>
+=======
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
 </members>
 </doc>

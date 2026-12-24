@@ -6,7 +6,11 @@
     <DataSources isList="true" count="4">
       <Table0 Ref="2" type="DataTableSource" isKey="true">
         <Alias>Table0</Alias>
+<<<<<<< HEAD
         <Columns isList="true" count="195">
+=======
+        <Columns isList="true" count="194">
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
           <value>Ma_Dvcs,System.String</value>
           <value>Stt_Rec,System.String</value>
           <value>Ma_Ct,System.String</value>
@@ -178,7 +182,10 @@
           <value>StrUQ,System.String</value>
           <value>So_HDMG,System.String</value>
           <value>Loai_HD,System.String</value>
+<<<<<<< HEAD
           <value>strThuLao,System.String</value>
+=======
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
           <value>Ngay_Cuoi_Thang1,System.DateTime</value>
           <value>Ngay_Het_Han_HD,System.String</value>
           <value>Ngay_Hien_Tai,System.String</value>
@@ -445,7 +452,11 @@
               <Name>Text7</Name>
               <Page isRef="6" />
               <Parent isRef="9" />
+<<<<<<< HEAD
               <Text>-  Căn cứ Luật Thương mại số 36/2005/QH11 ngày 14/06/2005 và các văn bản pháp luật liên quan;
+=======
+              <Text>-  Căn cứ Bộ luật Thương mại số 36/2005/QH11 ngày 14/6/2015 và các văn bản pháp luật liên quan;
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
 -  Căn cứ Luật dân sự số 91/2015/QH13 ngày 24/11/2015 và các văn bản pháp luật liên quan;	
 -  Căn cứ vào nhu cầu và khả năng của các bên.Chúng tôi gồm:</Text>
               <TextBrush>Black</TextBrush>
@@ -2739,7 +2750,11 @@ Tại: {Table0.Ten_NH}
       <Components isList="true" count="4">
         <PageFooterBand3 Ref="254" type="PageFooterBand" isKey="true">
           <Brush>Transparent</Brush>
+<<<<<<< HEAD
           <ClientRectangle>0,277.9,181,8</ClientRectangle>
+=======
+          <ClientRectangle>0,392.26,181,8</ClientRectangle>
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
           <Components isList="true" count="1">
             <Text82 Ref="255" type="Text" isKey="true">
               <Border>Top;Black;1;Solid;False;4;Black</Border>
@@ -3449,7 +3464,11 @@ Tại: {Table0.Ten_NH}
       <Components isList="true" count="2">
         <PageFooterBand4 Ref="300" type="PageFooterBand" isKey="true">
           <Brush>Transparent</Brush>
+<<<<<<< HEAD
           <ClientRectangle>0,277.9,181,8</ClientRectangle>
+=======
+          <ClientRectangle>0,392.26,181,8</ClientRectangle>
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
           <Components isList="true" count="1">
             <Text83 Ref="301" type="Text" isKey="true">
               <Border>Top;Black;1;Solid;False;4;Black</Border>
@@ -3615,7 +3634,11 @@ g)&amp;nbsp;&amp;nbsp;&amp;nbsp;Cung cấp thông tin của Khách hàng cho cơ
       <Components isList="true" count="2">
         <PageFooterBand5 Ref="310" type="PageFooterBand" isKey="true">
           <Brush>Transparent</Brush>
+<<<<<<< HEAD
           <ClientRectangle>0,277.9,181,8</ClientRectangle>
+=======
+          <ClientRectangle>0,335.08,181,8</ClientRectangle>
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
           <Components isList="true" count="1">
             <Text90 Ref="311" type="Text" isKey="true">
               <Border>Top;Black;1;Solid;False;4;Black</Border>
@@ -3786,10 +3809,17 @@ g)&amp;nbsp;&amp;nbsp;&amp;nbsp;Cung cấp thông tin của Khách hàng cho cơ
     <value>Stimulsoft.Report.Dll</value>
   </ReferencedAssemblies>
   <ReportAlias>Report</ReportAlias>
+<<<<<<< HEAD
   <ReportChanged>11/17/2026 1:35:17 PM</ReportChanged>
   <ReportCreated>1/11/2017 11:57:33 AM</ReportCreated>
   <ReportFile>D:\Cyber\ADF\Repo\HDX10_TG_DN.mrt</ReportFile>
   <ReportGuid>fb4ddfb38c4a40afb60f15e2e79120ec</ReportGuid>
+=======
+  <ReportChanged>8/26/2026 3:04:58 PM</ReportChanged>
+  <ReportCreated>1/11/2017 11:57:33 AM</ReportCreated>
+  <ReportFile>D:\CYBERSOFT\ADF_2025\Repo\HDX10_TG_DN.mrt</ReportFile>
+  <ReportGuid>3004513a8cf144a3b15f618970b4af9b</ReportGuid>
+>>>>>>> 300fdd04fc7d4d2b6cc036dde308ad3678301cd0
   <ReportImage isNull="true" />
   <ReportName>Report</ReportName>
   <ReportUnit>Millimeters</ReportUnit>
